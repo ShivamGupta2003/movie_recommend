@@ -268,7 +268,3 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 - [Google AI Studio](https://aistudio.google.com) for Gemini API
 - [Next.js](https://nextjs.org) by Vercel
 - [Google Fonts](https://fonts.google.com) for Playfair Display & DM Sans
-
----
-
-<p align="center">Made with ❤️ and ☕ · Give it a ⭐ if you liked it!</p>
