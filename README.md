@@ -2,11 +2,6 @@
 
 > A cinematic Next.js web app that fetches real movie data from IMDb via OMDb API and generates AI-powered sentiment analysis using Google Gemini.
 
-![Next.js](https://img.shields.io/badge/Next.js-16.x-black?style=flat-square&logo=next.js)
-![Gemini](https://img.shields.io/badge/Google_Gemini-1.5_Flash-blue?style=flat-square&logo=google)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4.x-38bdf8?style=flat-square&logo=tailwindcss)
-![License](https://img.shields.io/badge/License-MIT-gold?style=flat-square)
-
 ---
 
 ## ✨ Features
@@ -49,7 +44,7 @@ ai-movie-insight-builder/
 │   └── lib/
 │       ├── aiSummary.js              # Gemini API integration
 │       └── fetchMovie.js             # OMDb API integration
-├── .env.local                        # 🔐 API keys (not committed)
+├── .env.local                        # API keys (not committed)
 ├── .gitignore
 ├── jsconfig.json
 ├── next.config.mjs
@@ -75,7 +70,7 @@ Make sure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/ai-movie-insight-builder.git
+git clone https://github.com/ShivamGupta2003/movie_recommend
 cd ai-movie-insight-builder
 ```
 
